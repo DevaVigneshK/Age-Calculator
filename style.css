@@ -1,0 +1,41 @@
+
+body{
+    text-align:center;
+    margin-top:150px;
+    font-family:Arial;
+    background-color: rgb(158, 220, 220);
+}
+
+.container{
+    width:500px;
+    margin:auto;
+}
+
+#dob{
+    width: 200px;
+    height: 50px;
+    font-size: 24px;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    background-color:rgb(236, 228, 219);
+}
+
+#calculate{
+    padding:10px 20px;
+    font-size:16px;
+    border:none;
+    border-radius:8px;
+    background-color:rgb(88, 88, 188);
+    color:white;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+#calculate:hover{
+    background-color:darkblue;
+}
+
+#result{
+    margin-top:20px;
+}
